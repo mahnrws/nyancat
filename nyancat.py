@@ -331,7 +331,7 @@ class App:
     high_score = 0
 
     def __init__(self):
-        pyxel.init(width=160, height=90, caption="NyanCat")
+        pyxel.init(160, 90, title="NyanCat")
         pyxel.load(filename="assets/cat.pyxres")
 
         self.setup()
